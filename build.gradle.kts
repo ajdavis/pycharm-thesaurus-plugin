@@ -36,3 +36,7 @@ intellijPlatform {
         ideaVersion { sinceBuild = "263" }
     }
 }
+
+tasks.jar {
+    from(files("LICENSE", "THIRD_PARTY_NOTICES.txt")) { into("META-INF") }
+}

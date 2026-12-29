@@ -2,7 +2,7 @@
     <id>net.emptysquare.thesaurus</id>
     <name>Thesaurus</name>
     <vendor>emptysquare</vendor>
-    <description><![CDATA[Shows synonyms and definitions for the highlighted word, using a bundled WordNet dictionary and Wiktionary. The word is sent to en.wiktionary.org.]]></description>
+    <description><![CDATA[Shows synonyms and definitions for the highlighted word, using a bundled WordNet dictionary and Wiktionary. The word is sent to en.wiktionary.org. Wiktionary content is available under CC BY-SA 4.0.]]></description>
     <depends>com.intellij.modules.platform</depends>
 
     <actions>
