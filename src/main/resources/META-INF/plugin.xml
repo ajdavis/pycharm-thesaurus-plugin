@@ -1,0 +1,13 @@
+<idea-plugin>
+    <id>net.emptysquare.thesaurus</id>
+    <name>Thesaurus</name>
+    <vendor>emptysquare</vendor>
+    <description><![CDATA[Shows synonyms for the highlighted word, using an offline WordNet dictionary.]]></description>
+    <depends>com.intellij.modules.platform</depends>
+
+    <actions>
+        <action id="thesaurus.ShowSynonyms" class="thesaurus.ShowSynonymsAction" text="Show Synonyms">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
