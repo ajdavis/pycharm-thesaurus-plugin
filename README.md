@@ -1,6 +1,6 @@
 # Thesaurus
 
-A PyCharm plugin that shows synonyms for the highlighted word. Select a word (or just put the caret in it), right-click, and choose **Show Synonyms**. Picking a synonym replaces the word, keeping its capitalization. Lookups use a bundled WordNet 3.1 dictionary, so nothing is sent over the network.
+A PyCharm plugin that shows synonyms and definitions for the highlighted word. Select a word (or just put the caret in it), right-click, and choose **Show Synonyms**. Picking a synonym replaces the word, keeping its capitalization. Synonyms come from a bundled WordNet 3.1 dictionary and from [Wiktionary](https://en.wiktionary.org), which also supplies the definitions. **Each lookup sends the word to en.wiktionary.org.** If Wiktionary is unreachable, you still get the WordNet synonyms.
 
 ## Development setup on macOS
 
