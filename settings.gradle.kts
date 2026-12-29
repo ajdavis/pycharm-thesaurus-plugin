@@ -1,1 +1,1 @@
-rootProject.name = "thesaurus"
+rootProject.name = "wordhoard"

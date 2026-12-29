@@ -1,4 +1,4 @@
-# Thesaurus
+# Wordhoard
 
 A PyCharm plugin that shows synonyms and definitions for the highlighted word. Select a word (or just put the caret in it), right-click, and choose **Show Synonyms**. Picking a synonym replaces the word, keeping its capitalization. Synonyms come from a bundled WordNet 3.1 dictionary and from [Wiktionary](https://en.wiktionary.org), which also supplies the definitions. **Each lookup sends the word to en.wiktionary.org.** If Wiktionary is unreachable, you still get the WordNet synonyms.
 
@@ -13,7 +13,7 @@ A PyCharm plugin that shows synonyms and definitions for the highlighted word. S
 - `./gradlew test`---run the tests
 - `./gradlew runIde`---try the plugin in a sandboxed PyCharm
 - `./gradlew verifyPlugin`---check compatibility with PyCharm
-- `./gradlew buildPlugin`---build `build/distributions/thesaurus-1.0.0.zip`
+- `./gradlew buildPlugin`---build `build/distributions/wordhoard-1.0.0.zip`
 
 ## Install
 
